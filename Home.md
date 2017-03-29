@@ -1,4 +1,4 @@
-Blaize is a research project for activity tracking.
+Blaise is a research project for activity tracking.
 
 There are three parts, but they may not all make it into the public GitHub.
 
